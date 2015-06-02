@@ -20,7 +20,12 @@ chmod +x /etc/init.d/lircradio
 ```
 The python script should be loaded as a daemon. For that purpose the run-script is included. Unfortunately as I run Gentoo it is written for that distribution. Later I will add an Ubuntu open-rc runscript, but that will take time. And maybe once I will give systemd a try.  
 In the mean time you will have to try something yourself. If you get something working, I would love to include it. Look at the Gentoo init-script for hints.  
-You can also start it in a console like: `lircradio.py &` it then will daemonize.  
+You can also start it in a console like:
+```
+lircradio.py &
+echo start /tmp/mythtv-fiforadio
+``` 
+it then will daemonize. The second line is needed to activate ircat. For some reason ircat won't react until after starting up at least one keyword is processed.
 
 But before you run it you have to configure by running `lircradio.py --configure`. Several things will be done and checked.
  * It tries to detect available tv and audio cards. If more then one is found, it will select the first audio-card and the first ivtv-compatible tv-card or if not found the first not compatible card. For the audio-card it will check available mixers. First prefering 'Front', 'Master' or 'PCM' it will select the first. You can overrule this by specifying another together with --configure. See `lircradio.py --help`.  
