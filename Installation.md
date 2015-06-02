@@ -23,7 +23,9 @@ In the mean time you will have to try something yourself. If you get something w
 You can also start it in a console like: `lircradio.py &` it then will daemonize.  
 
 But before you run it you have to configure by running `lircradio.py --configure`. Several things will be done and checked.
- * It tries to detect available tv and audio cards. If more then one is found, it will select the first audio-card and the first ivtv-compatible tv-card or if not found the first not compatible card. For the audio-card it will check available mixers. First prefering 'Front', 'Master' or 'PCM' it will select the first. You can overrule this by specifying another together with --configure. See `lircradio.py --help`. Run `amixer --card <N> scontrols` for a list of available mixers for that card, <N> is here the card number. As the numbering can change between reboots, we use the card name.
+ * It tries to detect available tv and audio cards. If more then one is found, it will select the first audio-card and the first ivtv-compatible tv-card or if not found the first not compatible card. For the audio-card it will check available mixers. First prefering 'Front', 'Master' or 'PCM' it will select the first. You can overrule this by specifying another together with --configure. See `lircradio.py --help`.  
+Run `lircradio.py --list-alsa-cards` for a list of audio-cards.  
+Run `lircradio.py --list-mixers [--audio-card <cardname>]` for a list of available mixer-controls on the given card.
  * It will scan the radio for available frequencies.
  * If it doesn't already exists, it will create an `.ivtv` directory in your homedirectory. 
  * In there it creates two files:
