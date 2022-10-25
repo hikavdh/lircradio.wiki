@@ -1,4 +1,4 @@
-##The Workings
+## The Workings
 
 LircRadio consists of two Python script with separate functions. For now we forget the bash script `Commands.sh` and the run-script used for starting the service.  
 lircradio.py is the manager. When started it can do a few ad-hoc things, like showing available audio-cards, but mainly it checks everything, creates and or reads a configuration, starts a channel scan, starts the ircat daemon (if lircd is found loaded), lets the other script `radioFunctions.py` checkout its environment and then sits on top of the fifo-pipe waiting for keywords coming through, translating them to commands. Most actual commands, whether ad-hoc or in reaction to keywords coming in through the fifo-pipe are for processing passed through to `radioFunctions.py`.  
