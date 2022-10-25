@@ -1,4 +1,4 @@
-#LircRadio
+# LircRadio
 
 ## The idea
 
@@ -11,13 +11,13 @@ Since my original bash script was not as stable as I would want, I started to re
 
 Hika, Utrecht 31 may 2015
 
-##What can it do?
+## What can it do?
 
 With it you can run/start anything with a click on your remote or by echoing a keyword in the fifo-pipe in /tmp!
 
 Whow! Yes. But beyond the basics, playing/controlling analog radio and suspending/rebooting, you have to set it up yourself. And even there you have to do some setting up.
 
-##What do I need?
+## What do I need?
 
 For the basics just a linux computer with python 2, but to use a remote you need lirc, to control/play radio you need an analog (for now) ivtv compatible tv-card and of cause an alsa audio-card. Below is a list of the software it uses. It will run without most, but then it won't be able to do much. I have had the previous bash version in part working with non-ivtv cards, but I haven't jet implemented that. It will come in the coming weeks.
  * Python 2.6 or 2.7
