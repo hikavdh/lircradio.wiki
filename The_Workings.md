@@ -37,7 +37,7 @@ There are four types of commands:
 
 Any keyword received will be compared in that order, until a match is found. So using quit or a number as keyword for a type 2 command will never get that command executed! You will find further explanation, defaults for the semi-hardcoded Commands and an example of a Free-form single-line command in the configuration file `~/.ivtc/radioFunctions.conf`. You also will find Commands.sh there.
 
-##LIRC
+## LIRC
 Ones you have set up your keywords and if you want to use lirc to control it with your remote, you also have to setup lirc in your .lircrc file in your homedirectory. For instance like:
 ```
 begin
@@ -49,7 +49,7 @@ end
 ```
 prog is the lirc_id defined in `~/.ivtc/radioFunctions.conf`, button is the lirc code for your remote button and config is the keyword in `~/.ivtc/radioFunctions.conf`. Be sure to not assign the same button to both mythradio and mythtv, you can get unexpected results. I use a separate remote for lircradio.
 
-##Controling through ssh
+## Controling through ssh
 I use this as an alarmradio. In cron on my server/mythtv-backend I have an item that wakes-up the computer in my bedroom and sends start_radio to lircradio running there.
 ```
 #!/bin/bash
