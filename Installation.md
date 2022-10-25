@@ -1,4 +1,4 @@
-##Installation
+## Installation
 
 In the package you will find several files:
  * LICENCE
